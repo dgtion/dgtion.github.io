@@ -490,3 +490,35 @@ h6,
         margin-bottom: -75px;
     }
 }
+
+/* DGTION - Match Original Transparent Navbar */
+@media (min-width: 992px) {
+
+    .dgtion-navbar,
+    .dgtion-navbar.sticky-top,
+    .navbar-dark.dgtion-navbar,
+    .sticky-top.navbar-dark.dgtion-navbar {
+        background-color: rgba(9, 30, 62, 0.55) !important;
+        background-image: none !important;
+        position: absolute !important;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 9999;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .dgtion-navbar .navbar-nav .nav-link,
+    .dgtion-navbar.sticky-top .navbar-nav .nav-link {
+        color: #ffffff !important;
+    }
+
+    .dgtion-navbar .navbar-nav .nav-link:hover,
+    .dgtion-navbar .navbar-nav .nav-link.active {
+        color: #06A3DA !important;
+    }
+
+    .dgtion-navbar .navbar-brand {
+        background: transparent !important;
+    }
+}
