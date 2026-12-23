@@ -1,11 +1,9 @@
-  =>  Template Name    : Startup - Startup Website Template
+  =>  Name    : Dgtion - Company Website
 
-  =>  Template Link    : https://htmlcodex.com/startup-website-template
+  =>  Link    : https://dgtion.github.io
 
-  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+  =>  License : read the LICENSE.txt file
 
-  =>  Template Author  : HTML Codex
+  =>  Author  : dhikihandika
 
-  =>  Author Website   : https://htmlcodex.com
-
-  =>  About HTML Codex : HTML Codex is one of the top creators and publishers of Free HTML templates, HTML landing pages, HTML email templates and HTML snippets in the world. Read more at ( https://htmlcodex.com/about-us )
+  =>  Author  : https://dhikihandika.github.io
